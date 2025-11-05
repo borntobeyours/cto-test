@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "Latest gadgets and electronics",
+    "image": "/placeholders/category-electronics.jpg",
+    "subcategories": [
+      { "id": "1-1", "name": "Smartphones", "slug": "smartphones" },
+      { "id": "1-2", "name": "Laptops", "slug": "laptops" },
+      { "id": "1-3", "name": "Tablets", "slug": "tablets" },
+      { "id": "1-4", "name": "Audio", "slug": "audio" },
+      { "id": "1-5", "name": "Cameras", "slug": "cameras" }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Fashion",
+    "slug": "fashion",
+    "description": "Trendy clothing and accessories",
+    "image": "/placeholders/category-fashion.jpg",
+    "subcategories": [
+      { "id": "2-1", "name": "Men's Clothing", "slug": "mens-clothing" },
+      { "id": "2-2", "name": "Women's Clothing", "slug": "womens-clothing" },
+      { "id": "2-3", "name": "Kids Clothing", "slug": "kids-clothing" },
+      { "id": "2-4", "name": "Shoes", "slug": "shoes" },
+      { "id": "2-5", "name": "Accessories", "slug": "accessories" }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Home & Living",
+    "slug": "home-living",
+    "description": "Everything for your home",
+    "image": "/placeholders/category-home.jpg",
+    "subcategories": [
+      { "id": "3-1", "name": "Furniture", "slug": "furniture" },
+      { "id": "3-2", "name": "Kitchen", "slug": "kitchen" },
+      { "id": "3-3", "name": "Decor", "slug": "decor" },
+      { "id": "3-4", "name": "Bedding", "slug": "bedding" },
+      { "id": "3-5", "name": "Storage", "slug": "storage" }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Beauty & Health",
+    "slug": "beauty-health",
+    "description": "Beauty and wellness products",
+    "image": "/placeholders/category-beauty.jpg",
+    "subcategories": [
+      { "id": "4-1", "name": "Skincare", "slug": "skincare" },
+      { "id": "4-2", "name": "Makeup", "slug": "makeup" },
+      { "id": "4-3", "name": "Hair Care", "slug": "hair-care" },
+      { "id": "4-4", "name": "Fragrances", "slug": "fragrances" },
+      { "id": "4-5", "name": "Supplements", "slug": "supplements" }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Sports & Outdoor",
+    "slug": "sports-outdoor",
+    "description": "Gear for active lifestyle",
+    "image": "/placeholders/category-sports.jpg",
+    "subcategories": [
+      { "id": "5-1", "name": "Fitness", "slug": "fitness" },
+      { "id": "5-2", "name": "Outdoor Gear", "slug": "outdoor-gear" },
+      { "id": "5-3", "name": "Sports Wear", "slug": "sports-wear" },
+      { "id": "5-4", "name": "Cycling", "slug": "cycling" },
+      { "id": "5-5", "name": "Camping", "slug": "camping" }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Books & Media",
+    "slug": "books-media",
+    "description": "Books, movies, and music",
+    "image": "/placeholders/category-books.jpg",
+    "subcategories": [
+      { "id": "6-1", "name": "Books", "slug": "books" },
+      { "id": "6-2", "name": "Movies", "slug": "movies" },
+      { "id": "6-3", "name": "Music", "slug": "music" },
+      { "id": "6-4", "name": "Games", "slug": "games" },
+      { "id": "6-5", "name": "Magazines", "slug": "magazines" }
+    ]
+  }
+]
